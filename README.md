@@ -41,3 +41,4 @@ A self-serve individual view designed so students and management can track perso
 ## 🛠️ Tools Used
 * **Google Looker Studio** (Interactive Filters, KPI Scorecards, Calculated Fields, Data Blending, Row-Level Security)
 * **Google Sheets** (Data Cleaning, Reconciliation, Validation, Automated Formulas)
+* **AI-Assisted Workflow:** Leveraged AI tools to speed up formula drafting, debugging, and documentation while keeping the core data logic and final verification manual.
